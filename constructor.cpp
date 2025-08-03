@@ -19,3 +19,8 @@ class Rectangle {
     }
       void display() {
         cout << "Length: " << length << "\nBreadth: " << breadth << endl;
+
+	 cout << "Area: " << area() << endl;
+        cout << "Perimeter: " << perimeter() << endl;
+    
+
