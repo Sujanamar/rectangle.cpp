@@ -17,3 +17,5 @@ class Rectangle {
      float perimeter() {
         return 2 * (length + breadth);
     }
+      void display() {
+        cout << "Length: " << length << "\nBreadth: " << breadth << endl;
