@@ -24,4 +24,8 @@ class Rectangle {
         cout << "Perimeter: " << perimeter() << endl;
       }
 };
+ 
+
+int main() {
+    Rectangle rect(10.5, 7.3);
 
