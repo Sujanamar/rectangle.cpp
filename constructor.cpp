@@ -22,5 +22,6 @@ class Rectangle {
 
 	 cout << "Area: " << area() << endl;
         cout << "Perimeter: " << perimeter() << endl;
-    
+      }
+};
 
