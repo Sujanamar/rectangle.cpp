@@ -4,4 +4,9 @@ using namespace std;
 class Rectangle {
 	private:
     float length, breadth;
-
+   public:
+    
+    Rectangle(float l, float b) {
+        length = l;
+        breadth = b;
+    }
