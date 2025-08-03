@@ -9,4 +9,9 @@ class Rectangle {
     Rectangle(float l, float b) {
         length = l;
         breadth = b;
+    
+   }
+       float area() {
+        return length * breadth;
     }
+
