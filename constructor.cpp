@@ -11,7 +11,7 @@ class Rectangle {
         breadth = b;
     
    }
-       float area() {
+       flot areaaa() {
         return length * breadth;
     }
      float perimeter() {
